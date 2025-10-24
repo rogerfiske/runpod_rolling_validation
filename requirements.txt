@@ -1,0 +1,17 @@
+# RunPod Rolling Validation Requirements
+# Rolling Validation: Test last 1000 events sequentially
+
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# ML framework
+lightgbm>=4.0.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Optional (if using Jupyter)
+jupyter>=1.0.0
+ipykernel>=6.23.0
